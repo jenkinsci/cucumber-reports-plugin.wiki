@@ -1,12 +1,11 @@
 # Step by Step Configuration
 
-* Download the [jenkins cucumber plugin]
-(https://github.com/jenkinsci/cucumber-reports-plugin/downloads)
+* Download the [Cucumber-JVM Reports](https://wiki.jenkins-ci.org/display/JENKINS/Cucumber+Reports+Plugin) plugin
 
-## Install the jenkins cucumber plugin
+## Install the Jenkins cucumber plugin
 
 ## 1. Click the manage Jenkins link on the left hand navigation:
-![manage jenkins]
+![manage Jenkins]
 (https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/manage_jenkins-1.jpg)
 
 ## 2. Click Manage Plugins
