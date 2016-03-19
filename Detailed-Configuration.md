@@ -6,34 +6,34 @@
 
 ## 1. Click the manage Jenkins link on the left hand navigation:
 ![manage Jenkins]
-(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/manage_jenkins-1.jpg)
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/manage_jenkins.png)
 
 ## 2. Click Manage Plugins
 ![manage plugins]
-(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/manage_plugins.jpg)
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/manage_plugins.png)
 
 ## 3. Click Advanced Tab on the Manage Plugins Page
 ![advanced]
-(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/advanced.jpg)
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/advanced.png)
 
 ## 4. Click Choose File and locate the jenkins-cucumber.hpi file you downloaded earlier
 **Click Upload to upload the hpi file to the Jenkins server**
 ![upload]
-(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/upload.jpg)
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/upload.png)
 
 ## 5. Click the Available Tab and scroll down to the bottom of the page
 **Click the install without restart button**
 ![install]
-(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/install.jpg)
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/install.png)
 
 ## 6. Check the Restart Jenkins when installation is complete and no jobs are running box
 ![restart]
-(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/restart.jpg)
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/restart.png)
 
 ## 7. After Jenkins restarts go back to the Manage Plugins page and click the Installed Tab
 **Check cucumber-reports is installed and is ticked and the version is correct**
 ![installed]
-(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/installed.jpg)
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/installed.png)
 
 ## Configure the Plugin Once Installed
 
@@ -42,14 +42,14 @@
 **Check the box: Publish cucumber results as a report**
 **Enter the path relative to the job workspace where your cucumner.json file that you specified in the build step above is generated**
 ![installed]
-(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/configure_ruby.jpg)
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/configure_ruby.png)
 
 ## 2.Cucumber JVM - Open the configuration page for your job
 **If you are using maven and cucumber-jvm add a build shell step with maven clean install**
 **Check the box: Publish cucumber results as a report**
 **Enter the path relative to the job workspace where your cucumber.json file that you specified in the build step above is generated**
 ![installed]
-(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/configure_jvm.jpg)
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/configure_jvm.png)
 
 ## Notes on Configuration
 
