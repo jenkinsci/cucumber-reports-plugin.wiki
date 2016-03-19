@@ -14,7 +14,7 @@
 
 ## 3. Click Advanced Tab on the Manage Plugins Page
 ![advanced]
-(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/advanced.png)
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/advanced-tab.png)
 
 ## 4. Click Choose File and locate the jenkins-cucumber.hpi file you downloaded earlier
 **Click Upload to upload the hpi file to the Jenkins server**
