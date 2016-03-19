@@ -41,15 +41,21 @@
 **If you are using ruby cucumber add a build shell step with cucumber --format json -o cucumber.json**
 **Check the box: Publish cucumber results as a report**
 **Enter the path relative to the job workspace where your cucumner.json file that you specified in the build step above is generated**
-![installed]
+![Configuration]
 (https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/configure_ruby.png)
 
-## 2.Cucumber JVM - Open the configuration page for your job
+## 2. Cucumber JVM - Open the configuration page for your job
 **If you are using maven and cucumber-jvm add a build shell step with maven clean install**
 **Check the box: Publish cucumber results as a report**
 **Enter the path relative to the job workspace where your cucumber.json file that you specified in the build step above is generated**
-![installed]
+![Configuration]
 (https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/configure_jvm.png)
+
+## 2. Link to the report
+**Once the report is generated you can open it via link displayed on project details panel or on the job panel**
+![Link to the report]
+(https://github.com/jenkinsci/cucumber-reports-plugin/raw/master/.README/report-link.png)
+
 
 ## Notes on Configuration
 
@@ -63,4 +69,3 @@ The second config field is for when you have jenkins installed somewhere other t
 
 The assets are retrieved from the path http://hostname:8080/name_of_plugin/plugin_files_are_here - so in the case above http://hostname:8080/jenkins would be http://hostname:8080/jenkins/name_of_plugin/various_assets - you would have to supply the path to the name_of_plugin with both the leading and trailing slash (/) e.g. /jenkins/
 
-Sorry if it's confusing it's just how it had to be !!
